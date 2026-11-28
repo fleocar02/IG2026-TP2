@@ -37,6 +37,9 @@ body {
 
 .navbar-toggler:hover {
   background-color: rgba(0, 0, 0, 0.04);
+  border: 0;
+  background: transparent;
+  padding: 0;
 }
 
 .navbar-toggler-icon {
@@ -52,7 +55,7 @@ body {
   color: var(--texto);
 }
 
-/* Menú de navegación */
+/* Menú */
 .barra-navegacion .menu {
   background-color: var(--amarillo-claro);
   border: 0;
