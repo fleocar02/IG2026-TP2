@@ -13,6 +13,25 @@
     box-sizing: border-box;
 }
 
+/* Inicio */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+main img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+}
+
 /* Mobile First */
 @media (min-width: 0){
     
