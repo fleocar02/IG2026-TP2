@@ -13,21 +13,28 @@
     box-sizing: border-box;
 }
 
-/* Base y navegación Mobile First */
 body {
   margin: 0;
   background-color: var(--amarillo-claro);
   color: var(--texto);
 }
 
+/* Barra de Navegación */
 .navbar {
   background-color: var(--naranja);
+  padding: 1rem;
 }
 
-.barra-navegacion .nav-link,
-.barra-navegacion .dropdown-item {
-  color: var(--texto);
+.navbar-toggler {
+  border: 0;
+  background:transparent;
+  padding: 0;
 }
+
+.navbar-toggler-icon{
+  color: var(--bordo);
+}
+
 
 /* Inicio */
 main {
@@ -65,7 +72,6 @@ main a {
 
 main a:hover{
   background-color: var(--rosa);
-
 }
 
 /* Index: contenido secundario */
