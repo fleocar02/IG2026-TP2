@@ -35,6 +35,32 @@ body {
   color: var(--bordo);
 }
 
+.barra-navegacion .nav-link {
+  font-weight: 700;
+}
+
+.barra-navegacion .nav-link,
+.barra-navegacion .dropdown-item {
+  color: var(--texto);
+}
+
+/* Menú */
+.barra-navegacion .menu {
+  background-color: var(--naranja);
+  border: 0;
+  border-radius: 0.4em;
+  margin-top: 0rem;
+}
+
+.barra-navegacion .menu a {
+  color: var(--texto);
+  text-decoration: none;
+  display: block;
+}
+
+.menu a:hover{
+  color: var(--amarillo-claro);
+}
 
 /* Inicio */
 main {
