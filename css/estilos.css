@@ -1,16 +1,15 @@
 /* Colores del sitio */
 :root {
-    --bordo: #85371a;
-    --naranja: #f2762e;
-    --amarillo-claro: #fefaf4;
-    --celeste: #3a7ab0;
-    --rosa: #f04553;
-    --texto: #141414;
-
+  --bordo: #85371a;
+  --naranja: #f2762e;
+  --amarillo-claro: #fefaf4;
+  --celeste: #3a7ab0;
+  --rosa: #f04553;
+  --texto: #141414;
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
@@ -27,11 +26,11 @@ body {
 
 .navbar-toggler {
   border: 0;
-  background:transparent;
+  background: transparent;
   padding: 0;
 }
 
-.navbar-toggler-icon{
+.navbar-toggler-icon {
   color: var(--bordo);
 }
 
@@ -58,7 +57,7 @@ body {
   display: block;
 }
 
-.menu a:hover{
+.menu a:hover {
   color: var(--amarillo-claro);
 }
 
@@ -100,7 +99,7 @@ main a {
   transition-duration: 0.4s;
 }
 
-main a:hover{
+main a:hover {
   background-color: var(--rosa);
 }
 
@@ -121,18 +120,18 @@ article {
   width: 100%;
 }
 
-@media (min-width: 35rem){
+@media (min-width: 35rem) {
   article {
     flex-direction: row;
     align-items: center;
     gap: 1rem;
   }
 
-  .imagen-referente{
+  .imagen-referente {
     flex: 0 0 11rem;
   }
 
-  .texto-referente{
+  .texto-referente {
     flex: 1;
   }
 }
@@ -157,7 +156,8 @@ article {
   font-size: 0.88rem;
   min-height: 40px;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
 }
 
 #contenedor-filtros button:hover {
@@ -440,8 +440,14 @@ article {
     gap: 2rem;
     margin-top: 1rem;
   }
-  
+
   .imagen-referente {
     flex: 0 0 15rem;
+  }
+
+  footer {
+    background-color: var(--naranja);
+    padding: 1rem;
+    text-align: center;
   }
 }

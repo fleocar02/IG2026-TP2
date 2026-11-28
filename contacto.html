@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contacto</title>
@@ -18,9 +17,9 @@
       crossorigin="anonymous"
     ></script>
     <link rel="stylesheet" href="css/estilos.css" />
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="barra-navegacion">
       <nav class="navbar" aria-label="Barra de Navegación">
         <div class="container-fluid px-3">
@@ -81,8 +80,12 @@
                   Actualidad
                 </button>
                 <ul class="menu">
-                  <a class="menu-item" href="actualidad/index.html">Discusiones y Controversias</a>
-                  <a class="menu-item" href="actualidad/galeria.html">Galería</a>
+                  <a class="menu-item" href="actualidad/index.html"
+                    >Discusiones y Controversias</a
+                  >
+                  <a class="menu-item" href="actualidad/galeria.html"
+                    >Galería</a
+                  >
                 </ul>
               </li>
               <li class="nav-item">
@@ -99,43 +102,56 @@
       <p>Consultas sobre el colectivo De Fem, investigación o muestras.</p>
     </header>
 
+    <main>
+      <!--Utilizo de referencia el ejemplo de formularios provisto por la cátedra-->
+      <form id="formulario" method="post" action="#" novalidate>
+        <fieldset>
+          <legend>Datos de contacto</legend>
 
-<main>
-    <!--Utilizo de referencia el ejemplo de formularios provisto por la cátedra-->
-        <form id="formulario" method="post" action="#" novalidate>
-            <fieldset>
-                <legend>Datos de contacto</legend>
+          <div>
+            <label for="nombre">Nombre: *</label>
+            <input type="text" id="nombre" name="nombre" required />
+            <span id="error-nombre" class="mensaje-error"></span>
+          </div>
 
-                <div>
-                    <label for="nombre">Nombre: *</label>
-                    <input type="text" id="nombre" name="nombre" required />
-                    <span id="error-nombre" class="mensaje-error"></span>
-                </div>
+          <div>
+            <label for="email">Email: *</label>
+            <input type="email" id="email" name="email" required />
+            <span id="error-email" class="mensaje-error"></span>
+          </div>
 
-                <div>
-                    <label for="email">Email: *</label>
-                    <input type="email" id="email" name="email" required />
-                    <span id="error-email" class="mensaje-error"></span>
-                </div>
+          <div>
+            <label for="comentarios">Comentarios: *</label>
+            <textarea
+              id="comentarios"
+              name="comentarios"
+              rows="5"
+              required
+            ></textarea>
+            <span id="error-comentarios" class="mensaje-error"></span>
+          </div>
 
-                <div>
-                    <label for="comentarios">Comentarios: *</label>
-                    <textarea id="comentarios" name="comentarios" rows="5" required></textarea>
-                    <span id="error-comentarios" class="mensaje-error"></span>
-                </div>
+          <button type="submit">Enviar</button>
+        </fieldset>
 
-                <button type="submit">Enviar</button>
-            </fieldset>
-
-            <p id="mensaje-error" role="alert" aria-live="polite"></p>
-            <p id="mensaje-exito" role="status" aria-live="polite"></p>
-        </form>
+        <p id="mensaje-error" role="alert" aria-live="polite"></p>
+        <p id="mensaje-exito" role="status" aria-live="polite"></p>
+      </form>
     </main>
 
-<!--   <footer>
+    <!--   <footer>
      </footer> -->
 
     <script src="js/validacion_contacto.js" defer></script>
-</body>
-
+  </body>
+  <footer>
+    <p>
+      Para consultas generales póngase en contacto con la
+      <strong>Fundación Hilma af Klint</strong> Mail:
+      <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
+      <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o Moderna
+      Museet, Box 16382, SE-103 27 Estocolmo<br />
+      &copy; Todos los derechos reservados.
+    </p>
+  </footer>
 </html>
