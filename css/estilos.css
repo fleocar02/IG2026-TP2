@@ -26,26 +26,12 @@ body {
 
 .navbar-toggler {
   border: 0;
-<<<<<<< HEAD
   background: transparent;
   padding: 0;
 }
 
 .navbar-toggler-icon {
   color: var(--bordo);
-=======
-  background:transparent;
-  padding: 1rem;
-  border-radius: 0.4rem;
-  transition: background-color 0.2s ease;
-  color: var(--bordo);
-  font-size: 1rem;
-  font-weight: 700;
-}
-
-.navbar-toggler:hover {
-  background-color: rgba(0, 0, 0, 0.04);
->>>>>>> 58d7f9c6655bd8e0c15a085556402b9186d13643
 }
 
 .barra-navegacion .nav-link {
@@ -57,7 +43,7 @@ body {
   color: var(--texto);
 }
 
-/* Menú de navegación */
+/* Menú */
 .barra-navegacion .menu {
   background-color: var(--amarillo-claro);
   border: 0;
