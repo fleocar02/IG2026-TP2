@@ -46,7 +46,7 @@ body {
 
 /* Menú */
 .barra-navegacion .menu {
-  background-color: var(--naranja);
+  background-color: var(--amarillo-claro);
   border: 0;
   border-radius: 0.4em;
   margin-top: 0rem;
@@ -79,6 +79,10 @@ main img {
   max-width: 100%;
   height: auto;
   margin: 1rem auto;
+}
+
+.logo-inicio {
+  margin-bottom: 0;
 }
 
 /* Botones */
