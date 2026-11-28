@@ -21,22 +21,14 @@ body {
 /* Barra de Navegación */
 .navbar {
   background-color: var(--naranja);
-  padding: 1rem;
+  padding: auto 1rem;
 }
 
 .navbar-toggler {
-  border: 0;
-<<<<<<< HEAD
-  background: transparent;
-  padding: 0;
-}
-
-.navbar-toggler-icon {
-  color: var(--bordo);
-=======
   background:transparent;
   padding: 1rem;
   border-radius: 0.4rem;
+  border: none;
   transition: background-color 0.2s ease;
   color: var(--bordo);
   font-size: 1rem;
@@ -45,7 +37,10 @@ body {
 
 .navbar-toggler:hover {
   background-color: rgba(0, 0, 0, 0.04);
->>>>>>> 58d7f9c6655bd8e0c15a085556402b9186d13643
+}
+
+.navbar-toggler-icon {
+  color: var(--bordo);
 }
 
 .barra-navegacion .nav-link {
@@ -459,9 +454,10 @@ article {
     flex: 0 0 15rem;
   }
 
-  footer {
-    background-color: var(--naranja);
-    padding: 1rem;
-    text-align: center;
-  }
+}
+
+footer {
+  background-color: var(--naranja);
+  padding: 1rem;
+  text-align: center;
 }
