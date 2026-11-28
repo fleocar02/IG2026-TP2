@@ -28,11 +28,16 @@ body {
 .navbar-toggler {
   border: 0;
   background:transparent;
-  padding: 0;
+  padding: 1rem;
+  border-radius: 0.4rem;
+  transition: background-color 0.2s ease;
+  color: var(--bordo);
+  font-size: 1rem;
+  font-weight: 700;
 }
 
-.navbar-toggler-icon{
-  color: var(--bordo);
+.navbar-toggler:hover {
+  background-color: rgba(0, 0, 0, 0.04);
 }
 
 .barra-navegacion .nav-link {
@@ -44,7 +49,7 @@ body {
   color: var(--texto);
 }
 
-/* Menú */
+/* Menú de navegación */
 .barra-navegacion .menu {
   background-color: var(--amarillo-claro);
   border: 0;
