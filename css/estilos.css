@@ -254,7 +254,6 @@ article {
   }
 }
 
-
 .tres-columnas {
   display: flex;
   flex-direction: column;
@@ -293,7 +292,9 @@ article {
   font-size: 0.88rem;
   min-height: 40px;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease,
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
     color 0.2s ease;
 }
 
@@ -392,7 +393,9 @@ article {
   font: inherit;
   font-size: 0.85rem;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .btn-ir-carrusel:hover {
@@ -501,7 +504,9 @@ article {
   font-size: 0.88rem;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 #panel-carrusel button:hover,
@@ -617,7 +622,7 @@ footer a:hover {
 #info-contacto a {
   color: var(--celeste);
   transition: ease 0.1s;
-font-size: large;
+  font-size: large;
 }
 
 #info-contacto a:hover {
