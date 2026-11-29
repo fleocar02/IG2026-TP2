@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -19,6 +19,20 @@
       crossorigin="anonymous"
     ></script>
     <link rel="stylesheet" href="css/estilos.css" />
+    <!--Fuente Muli-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!--Fuente Cormorant Garamond-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header class="barra-navegacion">
@@ -34,7 +48,7 @@
             aria-expanded="false"
             type="button"
           >
-          <span aria-hidden="true">&#9776;</span>
+            <span aria-hidden="true">&#9776;</span>
           </button>
 
           <!--Lista de Items del Menú-->
@@ -52,7 +66,8 @@
                   type="button"
                   aria-expanded="false"
                 >
-                  Colectivo
+                  Colectivo &#9662;
+                  <!--Triangulo negro-->
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="colectivo/index.html"
@@ -69,7 +84,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Hilma af Klint
+                  Hilma af Klint &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="biografia/index.html">Biografía</a>
@@ -82,7 +97,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Actualidad
+                  Actualidad &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="actualidad/index.html"
@@ -108,40 +123,36 @@
     <main>
       <!--Contenido principal-->
       <section>
-        <div>
-          <img
-            class="logo-inicio"
-            src="img/lascincologo.png"
-            alt="Logo Las Cinco"
-            width="600px"
-          />
-          <p>
-            El colectivo artístico y espiritual fundado en Suecia a finales del
-            siglo XIX, pionero en la exploración de lo invisible y el arte
-            abstracto.
-          </p>
-        </div>
-
-        <div>
+        <img
+          class="logo-inicio"
+          src="img/lascincologo.png"
+          alt="Logo Las Cinco"
+          width="600px"
+        />
+        <p>
+          El colectivo artístico y espiritual fundado en Suecia a finales del
+          siglo XIX, pionero en la exploración de lo invisible y el arte
+          abstracto.
+        </p>
+      </section>
+      <section>
           <img
             src="img/evolucion_15.jpg"
             alt="Dibujos espirituales del grupo Las Cinco"
           />
-        </div>
-
-        <div>
+      </section>
+      <section>
           <h2>Exploración espiritual y creación grupal</h2>
           <p>Conoce sus sesiones de dibujo automático y su legado artístico.</p>
-        </div>
 
-        <a href="actualidad/galeria.html">Ir a la galería</a>
+        <a class="btn" href="actualidad/galeria.html">Ir a la galería</a>
       </section>
 
       <!--Contenido secundario-->
       <section>
         <h2>La referente</h2>
         <hr />
-        <article>
+        <article class="articulo-referente">
           <div class="imagen-referente">
             <img src="img/hilma_01.jpg" alt="Retrato de Hilma af Klint" />
           </div>
@@ -152,20 +163,37 @@
               por desarrollar un lenguaje visual abstracto antes que sus
               contemporáneos.
             </p>
-            <a href="./biografia/index.html">Conocer más</a>
+            <a class="btn" href="./biografia/index.html">Conocer más</a>
           </div>
         </article>
       </section>
     </main>
     <footer>
-      <p>
-        Para consultas generales póngase en contacto con la
-        <strong>Fundación Hilma af Klint</strong> Mail:
-        <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
-        <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o Moderna
-        Museet, Box 16382, SE-103 27 Estocolmo<br />
-        &copy; Todos los derechos reservados.
-      </p>
+      <section>
+        <p>
+          Para consultas generales póngase en contacto con la
+          <strong>Fundación Hilma af Klint</strong> Mail:
+          <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
+          <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o
+          Moderna Museet, Box 16382, SE-103 27 Estocolmo<br />
+          &copy; Todos los derechos reservados.
+        </p>
+      </section>
+      <section>
+        <h4>Colectivo</h4>
+        <hr />
+        <a href="colectivo/index.html">Perfil biográfico de Las Cinco</a>
+        <a href="colectivo/misticismo.html">Misticismo, Esoterismo y Arte</a>
+
+        <h4>Hilma af Klint</h4>
+        <hr />
+        <a href="biografia/index.html">Biografía</a>
+        <a href="biografia/su-obra.html">Su obra</a>
+
+        <h4>Actualidad</h4>
+        <a href="actualidad/index.html">Biografía</a>
+        <a href="actualidad/galeria.html">Biografía</a>
+      </section>
     </footer>
   </body>
 </html>

@@ -16,6 +16,7 @@ body {
   margin: 0;
   background-color: var(--amarillo-claro);
   color: var(--texto);
+  font-family: "Mulish", sans-serif;
 }
 
 /* Barra de Navegación */
@@ -25,9 +26,18 @@ body {
 }
 
 .navbar-toggler {
-  border: 0;
   background: transparent;
-  padding: 0;
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border: none;
+  transition: background-color 0.2s ease;
+  color: var(--bordo);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.navbar-toggler:hover {
+  background-color: rgba(0, 0, 0, 0.04);
 }
 
 .navbar-toggler-icon {
@@ -69,10 +79,30 @@ main {
   text-align: center;
 }
 
+main h1,
+main h2,
+main h3 {
+  line-height: 1em;
+  margin-top: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 900;
+}
+
+main p {
+  line-height: 1em;
+  max-width: 30rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 section {
   margin-bottom: 3rem;
 }
 
+section h1 {
+  padding-bottom: 0.4em;
+
+}
 main img {
   display: block;
   max-width: 100%;
@@ -85,7 +115,7 @@ main img {
 }
 
 /* Botones */
-main a {
+.btn {
   display: inline-block;
   margin-top: 1em;
   padding: 1em 1em;
@@ -99,7 +129,7 @@ main a {
   transition-duration: 0.4s;
 }
 
-main a:hover {
+.btn:hover {
   background-color: var(--rosa);
 }
 
@@ -109,6 +139,13 @@ section:last-of-type {
 }
 
 article {
+  display: block;
+  gap: 1rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.articulo-referente {
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -121,7 +158,7 @@ article {
 }
 
 @media (min-width: 35rem) {
-  article {
+  .articulo-referente {
     flex-direction: row;
     align-items: center;
     gap: 1rem;
@@ -133,6 +170,53 @@ article {
 
   .texto-referente {
     flex: 1;
+  }
+}
+
+/* Colectivo: Perfil biográfico de las Cinco */
+
+.integrantes {
+  margin: 2em;
+  padding: 1em;
+}
+.ficha-integrante {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1em;
+  text-align: left;
+}
+
+.ficha-info {
+  flex: 1;
+  padding: 1em;
+}
+
+.ficha-info h2 {
+  margin-top: 0;
+  margin-bottom: 0.3em;
+}
+
+.ficha-foto {
+  width: 100%;
+}
+
+.ficha-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 45rem) {
+  .ficha-integrante {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .ficha-foto {
+    flex: 0 0 14rem;
   }
 }
 
@@ -156,7 +240,9 @@ article {
   font-size: 0.88rem;
   min-height: 40px;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease,
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
     color 0.2s ease;
 }
 
@@ -255,7 +341,9 @@ article {
   font: inherit;
   font-size: 0.85rem;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .btn-ir-carrusel:hover {
@@ -364,7 +452,9 @@ article {
   font-size: 0.88rem;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 #panel-carrusel button:hover,
@@ -433,7 +523,6 @@ article {
   main img {
     margin-top: 1rem;
     margin-bottom: 1rem;
-    border-radius: 1rem;
   }
 
   article {
@@ -444,10 +533,10 @@ article {
   .imagen-referente {
     flex: 0 0 15rem;
   }
+}
 
-  footer {
-    background-color: var(--naranja);
-    padding: 1rem;
-    text-align: center;
-  }
+footer {
+  background-color: var(--naranja);
+  padding: 1rem;
+  text-align: center;
 }
