@@ -84,6 +84,8 @@ main h2,
 main h3 {
   line-height: 1em;
   margin-top: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 900;
 }
 
 main p {
