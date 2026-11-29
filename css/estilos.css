@@ -75,7 +75,6 @@ body {
 main {
   max-width: 40rem;
   margin: 0 auto;
-  padding: 2rem 1rem;
   text-align: center;
 }
 
@@ -101,7 +100,6 @@ section {
 
 section h1 {
   padding-bottom: 0.4em;
-
 }
 main img {
   display: block;
@@ -240,9 +238,7 @@ article {
   font-size: 0.88rem;
   min-height: 40px;
   cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease,
+  transition: background-color 0.2s ease, border-color 0.2s ease,
     color 0.2s ease;
 }
 
@@ -341,9 +337,7 @@ article {
   font: inherit;
   font-size: 0.85rem;
   cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn-ir-carrusel:hover {
@@ -452,9 +446,7 @@ article {
   font-size: 0.88rem;
   text-decoration: none;
   cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 #panel-carrusel button:hover,
