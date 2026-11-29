@@ -218,6 +218,61 @@ article {
   }
 }
 
+/* Colectivo: Misticismo, Esoterismo y Arte */
+
+.dos-columnas {
+  display: flex;
+  gap: 3rem;
+  padding: 2rem;
+}
+
+.columna-izq,
+.columna-der {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0; /* evitar desbordes en flex */
+}
+.columna-izq img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (min-width: 45rem) {
+  .dos-columnas {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .columna-izq {
+    flex: 1;
+  }
+
+  .columna-der {
+    flex: 1;
+  }
+}
+
+
+.tres-columnas {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tres-columnas article {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (min-width: 45rem) {
+  .tres-columnas {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
 /* Galeria */
 #contenedor-filtros {
   display: flex;
