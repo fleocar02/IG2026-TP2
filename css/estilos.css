@@ -283,6 +283,14 @@ article {
   }
 }
 
+figcaption {
+  text-align: center;
+font-size: small;
+}
+
+blockquote {
+text-align: center;
+}
 /* Galeria */
 #contenedor-filtros {
   display: flex;
