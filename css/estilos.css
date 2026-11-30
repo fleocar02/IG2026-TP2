@@ -80,7 +80,8 @@ main {
 
 main h1,
 main h2,
-main h3 {
+main h3,
+main h4 {
   line-height: 1em;
   margin-top: 0;
   font-family: "Cormorant Garamond", serif;
@@ -155,11 +156,6 @@ article {
   width: 100%;
 }
 
-/* Material externo */
-.videos-recomendados {
-  text-align: left;
-}
-
 @media (min-width: 35rem) {
   .articulo-referente {
     flex-direction: row;
@@ -174,6 +170,16 @@ article {
   .texto-referente {
     flex: 1;
   }
+}
+
+/* Material externo */
+
+.contenedor-video {
+  margin: 0
+}
+
+.videos-recomendados h2 {
+  text-align: left;
 }
 
 /* Colectivo: Perfil biográfico de las Cinco */
@@ -228,7 +234,7 @@ article {
 .dos-columnas {
   display: flex;
   gap: 3rem;
-  padding: 2rem;
+  padding: 1rem;
 }
 
 .columna-izq,

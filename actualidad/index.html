@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -58,7 +58,7 @@
                   type="button"
                   aria-expanded="false"
                 >
-                  Colectivo
+                  Colectivo &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="../colectivo/index.html"
@@ -75,7 +75,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Hilma af Klint
+                  Hilma af Klint &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="../biografia/index.html"
@@ -92,7 +92,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Actualidad
+                  Actualidad &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="../actualidad/index.html"
@@ -130,41 +130,44 @@
       </section>
       <hr />
 
+      <img src="../img/La-Fundacion.png" alt="La Fundacion" />
+
       <section class="dos-columnas">
         <!-- Columna izquierda -->
-        <div class="columna-izq">
-          <img src="../img/Kandinsky-afKlint.png" alt="Kandinsky-afKlint" />
-
+        <article class="columna-izq">
           <h2>¿Pionera del arte abstracto o médium esotérica?</h2>
+          <hr />
           <p>
             La crítica contemporánea debate si encasillar a Af Klint como la
             «primera pintora abstracta» (adelantándose a Kandinsky o Mondrian)
             distorsiona su verdadera intención.
           </p>
 
-          <h4>Lectura formalista vs. espiritual</h4>
-          <p>
-            Algunos historiadores advierten que leer sus cuadros bajo los
-            criterios de la vanguardia moderna borra el hecho de que ella no
-            buscaba hacer «arte por el arte», sino diagramas metafísicos y mapas
-            de energías invisibles dictados por entidades espirituales.
-          </p>
+          <section>
+            <h4>Lectura formalista vs. espiritual</h4>
+            <p>
+              Algunos historiadores advierten que leer sus cuadros bajo los
+              criterios de la vanguardia moderna borra el hecho de que ella no
+              buscaba hacer «arte por el arte», sino diagramas metafísicos y
+              mapas de energías invisibles dictados por entidades espirituales.
+            </p>
 
-          <h4>Revisión de la historia del arte</h4>
-          <p>
-            Por otro lado, retrospectivas de gran escala (como las del
-            Guggenheim Bilbao y el Centre Pompidou) utilizan su caso para
-            señalar cómo la historia del arte occidental excluyó
-            sistemáticamente a las mujeres y descalificó las prácticas
-            espiritistas como «irracionales» o «aficionadas».
-          </p>
-        </div>
+            <h4>Revisión de la historia del arte</h4>
+            <p>
+              Por otro lado, retrospectivas de gran escala (como las del
+              Guggenheim Bilbao y el Centre Pompidou) utilizan su caso para
+              señalar cómo la historia del arte occidental excluyó
+              sistemáticamente a las mujeres y descalificó las prácticas
+              espiritistas como «irracionales» o «aficionadas».
+            </p>
+            <img src="../img/Kandinsky-afKlint.png" alt="Kandinsky-afKlint" />
+          </section>
+        </article>
 
         <!-- Columna 2 -->
-        <div class="columna-der">
-          <img src="../img/La-Fundacion.png" alt="La Fundacion" />
-
+        <article class="columna-der">
           <h2>Conflictos legales, mercado y gestión de su legado</h2>
+          <hr />
           <p>
             La explosión de popularidad global de Af Klint ha generado tensiones
             institucionales y éticas en Suecia.
@@ -187,32 +190,44 @@
             exhibición de obras que ella misma consideró «no aptas» para el
             público general.
           </p>
-        </div>
+        </article>
       </section>
-
-      <div class="contenedor-video">
-        <iframe
-          width="560"
-          height="315"
-          src="https://www.youtube.com/embed/vUktozuQ1BA?si=bxqsgzXPRCKFFewD"
-          title="YouTube video player"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        ></iframe>
-      </div>
     </main>
 
     <footer>
-      <p>
-        Para consultas generales póngase en contacto con la
-        <strong>Fundación Hilma af Klint</strong> Mail:
-        <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
-        <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o Moderna
-        Museet, Box 16382, SE-103 27 Estocolmo<br />
-        &copy; Todos los derechos reservados.
-      </p>
+      <section class="tres-columnas" id="nav-footer">
+        <article>
+          <h4>Colectivo</h4>
+          <hr />
+          <a href="colectivo/index.html">Perfil biográfico de Las Cinco</a
+          ><br />
+          <a href="colectivo/misticismo.html">Misticismo, Esoterismo y Arte</a>
+        </article>
+        <article>
+          <h4>Hilma af Klint</h4>
+          <hr />
+          <a href="biografia/index.html">Biografía</a><br />
+          <a href="biografia/su-obra.html">Su obra</a>
+        </article>
+        <article>
+          <h4>Actualidad</h4>
+          <hr />
+          <a href="actualidad/index.html">Discusiones y Controversias</a><br />
+          <a href="actualidad/galeria.html">Galería</a>
+        </article>
+      </section>
+      <section id="info-contacto">
+        <p>
+          Para consultas generales póngase en contacto con la
+          <strong>Fundación Hilma af Klint</strong> <br />
+          <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
+          O utilice nuestro <strong>canal de contacto</strong>, haciendo click
+          <a href="contacto.html">aquí</a> <br />
+          <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o
+          Moderna Museet, Box 16382, SE-103 27 Estocolmo<br />
+          &copy; Todos los derechos reservados.
+        </p>
+      </section>
     </footer>
   </body>
 </html>
