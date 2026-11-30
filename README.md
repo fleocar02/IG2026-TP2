@@ -39,6 +39,7 @@ La funcionalidad elegida fue el filtrado de las pinturas según las series, divi
 ---
 ## 🤖 Declaración de IA
 La concepción del proyecto, las decisiones estéticas y visuales, la arquitectura general, la selección y curaduría de contenidos, así como la integración final y las pruebas del código fueron realizadas y validadas de forma autónoma (y/o en trabajo colaborativo con el equipo), asumiendo plena responsabilidad académica sobre el resultado entregado. No se delegó a la IA la autoría conceptual ni la toma de decisiones creativas del trabajo. 
+Para saber a profundidad cómo fue utilizada para el proyecto, dirigirse a la Documentación
 
 ---
 ## 📄 Documentacion del Proyecto
