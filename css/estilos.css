@@ -132,7 +132,7 @@ main img {
 }
 
 /* Index: contenido secundario */
-section:last-of-type {
+.referente {
   text-align: left;
 }
 
@@ -153,6 +153,11 @@ article {
 .imagen-referente img {
   margin: 0;
   width: 100%;
+}
+
+/* Material externo */
+.videos-recomendados {
+  text-align: left;
 }
 
 @media (min-width: 35rem) {
@@ -606,9 +611,13 @@ footer a:hover {
 }
 
 #nav-footer {
-  margin-left: 20rem;
-  margin-right: 20rem;
   padding: 1rem;
+  gap: 0;
+}
+
+#nav-footer article {
+  margin-left: 5rem;
+  margin-right: 5rem;
 }
 
 #nav-footer h4 {
