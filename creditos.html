@@ -32,6 +32,7 @@
   />
   <body>
     <header class="barra-navegacion">
+      <!--Navbar responsive con Bootstrap-->
       <nav class="navbar" aria-label="Barra de Navegación">
         <div class="container-fluid px-3">
           <button
@@ -44,6 +45,23 @@
           >
             <span aria-hidden="true">&#9776;</span>
           </button>
+
+          <ul
+            class="navbar-nav flex-row flex-wrap align-items-center gap-3 ms-lg-auto"
+          >
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="actualidad/galeria.html">Galería</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="creditos.html">Créditos</a>
+            </li>
+          </ul>
 
           <div class="collapse navbar-collapse w-100" id="menuNavegacion">
             <ul class="navbar-nav me-auto text-start">
@@ -58,7 +76,7 @@
                   type="button"
                   aria-expanded="false"
                 >
-                  Colectivo
+                  Colectivo &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="colectivo/index.html"
@@ -75,7 +93,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Hilma af Klint
+                  Hilma af Klint &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="biografia/index.html">Biografía</a>
@@ -88,7 +106,7 @@
                   data-bs-toggle="menu"
                   type="button"
                 >
-                  Actualidad
+                  Actualidad &#9662;
                 </button>
                 <ul class="menu">
                   <a class="menu-item" href="actualidad/index.html"
@@ -109,7 +127,91 @@
           </div>
         </div>
       </nav>
-      <h1>Créditos</h1>
     </header>
+    <main>
+      <section>
+        <h1>Sobre nosotrxs...</h1>
+        <hr />
+        <p>
+          Somos estudiantes de la
+          <strong>Licenciatura en Artes Multimediales</strong> de la UNA y
+          presentamos este proyecto en el marco del
+          <em>Trabajo Práctico N°2</em> para la asignatura<strong>
+            Informática General
+          </strong>
+          (Cátedra Drelichman).
+        </p>
+      </section>
+      <div class="tres-columnas">
+        <section class="fotos-creditos">
+            <img
+              src="img/creditos-clara.jpg"
+              alt="Foto de gato comiendo churu"
+            />
+          <article>
+            <h2>Clara</h2>
+            <hr />
+            <p>Aquí va el texto de Clara</p>
+          </article>
+        </section>
+        <section class="fotos-creditos">
+            <img
+              src="img/creditos-fabri.jpg"
+              alt="Foto de gato mirando a la cámara con sueño"
+            />
+          <article>
+            <h2>Fabrizio</h2>
+            <hr />
+            <p>Diseño visual y composición del sitio.</p>
+          </article>
+        </section>
+        <section class="fotos-creditos">
+            <img
+              src="img/creditos-marce.jpg"
+              alt="Foto de gato comiendo churu"
+            />
+          <article>
+            <h2>Marcela</h2>
+            <hr />
+            <p>Aquí va el texto de Marce</p>
+          </article>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <section class="tres-columnas" id="nav-footer">
+        <article>
+          <h4>Colectivo</h4>
+          <hr />
+          <a href="colectivo/index.html">Perfil biográfico de Las Cinco</a
+          ><br />
+          <a href="colectivo/misticismo.html">Misticismo, Esoterismo y Arte</a>
+        </article>
+        <article>
+          <h4>Hilma af Klint</h4>
+          <hr />
+          <a href="biografia/index.html">Biografía</a><br />
+          <a href="biografia/su-obra.html">Su obra</a>
+        </article>
+        <article>
+          <h4>Actualidad</h4>
+          <hr />
+          <a href="actualidad/index.html">Discusiones y Controversias</a><br />
+          <a href="actualidad/galeria.html">Galería</a>
+        </article>
+      </section>
+      <section id="info-contacto">
+        <p>
+          Para consultas generales póngase en contacto con la
+          <strong>Fundación Hilma af Klint</strong> <br />
+          <a href="mailto:info@hilmaafklint.se">info@hilmaafklint.se</a><br />
+          O utilice nuestro <strong>canal de contacto</strong>, haciendo click
+          <a href="contacto.html">aquí</a> <br />
+          <strong>Dirección postal:</strong> FUNDACION HILMA AF KLINT, c/o
+          Moderna Museet, Box 16382, SE-103 27 Estocolmo<br />
+          &copy; Todos los derechos reservados.
+        </p>
+      </section>
+    </footer>
   </body>
 </html>
