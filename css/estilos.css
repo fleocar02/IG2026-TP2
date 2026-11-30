@@ -175,11 +175,45 @@ article {
 /* Material externo */
 
 .contenedor-video {
+  width: 100%;
+  max-width: 100%;
   margin: 0;
+}
+
+.contenedor-video iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
 }
 
 .videos-recomendados h2 {
   text-align: left;
+}
+/* Apilar en pantallas chicas y poner a la par desde 45rem */
+@media (max-width: 45rem) {
+  .videos-recomendados .dos-columnas {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .videos-recomendados .dos-columnas article {
+    width: 100%;
+  }
+}
+
+@media (min-width: 46rem) {
+  .videos-recomendados .dos-columnas {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .videos-recomendados .dos-columnas article {
+    flex: 1 1 0;
+    min-width: 0;
+  }
 }
 
 /* Colectivo: Perfil biográfico de las Cinco */
