@@ -175,7 +175,7 @@ article {
 /* Material externo */
 
 .contenedor-video {
-  margin: 0
+  margin: 0;
 }
 
 .videos-recomendados h2 {
@@ -285,11 +285,11 @@ article {
 
 figcaption {
   text-align: center;
-font-size: small;
+  font-size: small;
 }
 
 blockquote {
-text-align: center;
+  text-align: center;
 }
 /* Galeria */
 #contenedor-filtros {
@@ -604,6 +604,58 @@ text-align: center;
   .imagen-referente {
     flex: 0 0 15rem;
   }
+}
+
+/* Formulario de contacto */
+#formulario {
+  max-width: 30rem;
+  margin: 2rem auto;
+  text-align: left;
+}
+
+#formulario fieldset {
+  border: 1px solid var(--bordo);
+  padding: 1rem;
+}
+
+#formulario legend {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 900;
+  color: var(--bordo);
+  width: auto;
+}
+
+#formulario div {
+  margin-bottom: 1rem;
+}
+
+#formulario label {
+  display: block;
+  font-weight: 700;
+}
+
+#formulario input,
+#formulario textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--texto);
+  background-color: var(--amarillo-claro);
+}
+
+.mensaje-error,
+#mensaje-error {
+  display: block;
+  color: var(--rosa);
+  margin-top: 1rem;
+}
+
+#mensaje-exito {
+  color: var(--celeste);
+  font-weight: 700;
+  margin-top: 1rem;
 }
 
 /* Footer / Pie de página */
